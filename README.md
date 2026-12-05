@@ -18,6 +18,11 @@ Open `index.html` in a modern web browser.
 - `index.html` - Quiz page and JavaScript quiz logic
 - `README.md` - Project documentation
 
+## Theme
+The theme of the quiz is based on the content of the handbook and some additional questions created by me.
+
 ## Where does the questions come from?
-- `Question 1 and 2`- from the handbook
-- `Question 3`- from my self
+- `Question 1, 2`- from the handbook
+- `Question 3, 4`- from my self
+## My best score
+QVD:  3 out of the 3
