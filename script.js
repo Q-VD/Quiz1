@@ -45,9 +45,14 @@ let score = 0;
 
 function show(){
     const { q, answers } = question[current];
+
     document.getElementById("question").textContent = q;
+
+    document.getElementById("question-number").textContent = current + 1;
+
     const box = document.getElementById("answer");
     box.replaceChildren();
+    
     answers.forEach((text, i) => {
         const button = document.createElement("button");
         button.textContent = text;
