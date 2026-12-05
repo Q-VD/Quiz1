@@ -52,7 +52,7 @@ function show(){
 
     const box = document.getElementById("answer");
     box.replaceChildren();
-    
+
     answers.forEach((text, i) => {
         const button = document.createElement("button");
         button.textContent = text;

@@ -20,6 +20,7 @@ Open `index.html` in a modern web browser.
 
 - `index.html` - Quiz page and JavaScript quiz logic
 - `README.md` - Project documentation
+- `style.css` - Stylesheet for the quiz page, created by ChatGPT
 
 ## Theme
 The theme of the quiz isn't based on any specific topic, but rather a mix of questions from the handbook and some created by me. 
