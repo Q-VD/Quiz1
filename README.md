@@ -2,6 +2,9 @@
 
 A small browser-based quiz built with HTML and JavaScript.
 
+## Amount of questions
+The quiz contains 40 questions in total.
+
 ## Features
 
 - Displays one question at a time
@@ -19,7 +22,18 @@ Open `index.html` in a modern web browser.
 - `README.md` - Project documentation
 
 ## Theme
-The theme of the quiz is based on the content of the handbook and some additional questions created by me.
+The theme of the quiz isn't based on any specific topic, but rather a mix of questions from the handbook and some created by me. 
+The following themes are covered in the quiz:
+- General knowledge
+- Programming concepts
+- JavaScript fundamentals
+- Chemistry
+- Physics
+- Biology
+- Mathematics
+- History
+- Geography
+- Sports
 
 ## Where does the questions come from?
 - `Question 1, 2`- from the handbook
