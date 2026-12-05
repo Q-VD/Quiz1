@@ -18,23 +18,23 @@
             let score = 0;
 
             function show(){
-                const { q, answers } = questions[current];
-                document.getElementById("question").textConstent = q;
-                const box = document.getElementById("answers");
+                const { q, answers } = question[current];
+                document.getElementById("question").textContent = q;
+                const box = document.getElementById("answer");
                 box.replaceChildren();
                 answers.forEach((text, i) => {
-                    const button = dowument.createElement("button");
+                    const button = document.createElement("button");
                     button.textContent = text;
-                    button.onClick = () => pick(i);
+                    button.onclick = () => pick(i);
                     box.append(button);
                 });
             }
 
             function pick(i) {
-                if (i === questions[current].correct) score ++;
+                if (i === question[current].correct) score ++;
                 current++;
-                if(current < questions.length) show();
-                else document.getElementById("score").textContent = `You got ${score} out of ${questions.length}!`
+                if(current < question.length) show();
+                else document.getElementById("score").textContent = `You got ${score} out of ${question.length}!`
             }
 
             show();
